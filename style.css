@@ -53,8 +53,34 @@ body{
 .btn-icon{background:transparent;border:none;color:var(--text);cursor:pointer;padding:0.25rem;border-radius:6px}
 .btn-icon:hover{background:#f1f5f9}
 
-@media (max-width:420px){
-  .app{padding:1rem}
-  .app__title{font-size:1.25rem}
-  .task-form__input{font-size:0.95rem}
+@media (max-width:480px){
+  .app{
+    padding:0.75rem;
+    margin:0 0.5rem;
+  }
+  .app__title{
+    font-size:1.125rem;
+  }
+  .task-form{
+    flex-direction:column;
+    gap:0.5rem;
+  }
+  .task-form__input{
+    font-size:1rem;
+    width:100%;
+    padding:0.8rem 0.75rem;
+  }
+  .task-form__add{
+    width:100%;
+    padding:0.65rem;
+    border-radius:8px;
+  }
+  .task{
+    padding:0.5rem;
+  }
+  .task__checkbox{
+    width:22px;height:22px;border-radius:6px;
+  }
+  .task__text{font-size:0.95rem}
+  .task__actions{gap:0.25rem}
 }
